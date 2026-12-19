@@ -1872,8 +1872,14 @@ function stopDialogMusic() {
   if (!current) return;
   try {
     if (current.audio) {
-      if (typeof current.audio.stop === "function") current.audio.stop();
-      else if (typeof current.audio.pause === "function") current.audio.pause();
+      const audio = current.audio;
+      if (typeof audio.then === "function") {
+        Promise.resolve(audio).then(sound => sound?.stop?.({ fade: 0 })).catch(() => {});
+      } else if (typeof audio.stop === "function") {
+        Promise.resolve(audio.stop({ fade: 0 })).catch(() => {});
+      } else if (typeof audio.pause === "function") {
+        audio.pause();
+      }
     }
     if (current.playlist) {
       if (current.sound) {
@@ -1922,7 +1928,7 @@ function startDialogMusic(music, key) {
         // Надёжнее играть трек локально через AudioHelper: это работает и у игроков,
         // не требуя прав на изменение документа плейлиста, и учитывает громкость из настроек.
         if (soundPath && helper && typeof helper.play === "function") {
-          const audio = helper.play({
+          const audio = await helper.play({
             src: soundPath,
             channel: "music",
             loop: true,
@@ -1931,7 +1937,7 @@ function startDialogMusic(music, key) {
             playbackRate: 1
           });
           if (activeDialogMusic !== state) {
-            try { audio?.stop?.(); } catch (err) { /* noop */ }
+            try { Promise.resolve(audio?.stop?.({ fade: 0 })).catch(() => {}); } catch (err) { /* noop */ }
             return;
           }
           state.audio = audio;
@@ -1957,7 +1963,7 @@ function startDialogMusic(music, key) {
       if (music.src) {
         const helper = globalThis.foundry?.audio?.AudioHelper ?? globalThis.AudioHelper;
         if (!helper || typeof helper.play !== "function") return;
-        const audio = helper.play({
+        const audio = await helper.play({
           src: music.src,
           channel: "music",
           loop: true,
@@ -1966,7 +1972,7 @@ function startDialogMusic(music, key) {
           playbackRate: 1
         });
         if (activeDialogMusic !== state) {
-          try { audio?.stop?.(); } catch (err) { /* noop */ }
+          try { Promise.resolve(audio?.stop?.({ fade: 0 })).catch(() => {}); } catch (err) { /* noop */ }
           return;
         }
         state.audio = audio;

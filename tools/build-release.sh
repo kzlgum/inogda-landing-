@@ -17,7 +17,7 @@ with zipfile.ZipFile(out, "w", zipfile.ZIP_DEFLATED) as zf:
             continue
         if any(part in skip_dirs for part in path.parts):
             continue
-        if path.name in skip_files:
+        if path.name in skip_files or path.suffix == ".zip":
             continue
         zf.write(path, path.as_posix())
 print(f"Built {out} ({version})")

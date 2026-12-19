@@ -1,15 +1,16 @@
 {
   "id": "inogda-landing",
   "title": "Inogda Landing",
-  "description": "Настраиваемая титульная сцена-лендинг для Foundry VTT: карточки персонажей, разделы и подкатегории, «Летопись», диалоги с иллюстрациями и музыкой, настройка фона, эффектов и цветовых схем.",
-  "version": "2.0.1",
+  "description": "<p>Настраиваемая титульная сцена-лендинг для Foundry VTT: карточки персонажей, разделы и подкатегории, «Летопись», диалоги с иллюстрациями и музыкой, настройка фона, эффектов и цветовых схем.</p><p>A customizable landing page for Foundry VTT with character cards, sections and subcategories, Chronicle and Dialogue views, background art, color schemes and visual effects.</p>",
+  "version": "2.0.2",
   "compatibility": {
     "minimum": "14",
     "verified": "14"
   },
   "authors": [
     {
-      "name": "Inogda Landing contributors"
+      "name": "kzlgum",
+      "url": "https://github.com/kzlgum"
     }
   ],
   "esmodules": [
@@ -18,12 +19,19 @@
   "styles": [
     "styles/landing.css"
   ],
-  "readme": "README.md",
-  "changelog": "CHANGELOG.md",
-  "license": "MIT",
+  "readme": "https://raw.githubusercontent.com/kzlgum/inogda-landing-/main/README.md",
+  "changelog": "https://github.com/kzlgum/inogda-landing-/blob/main/CHANGELOG.md",
+  "license": "https://raw.githubusercontent.com/kzlgum/inogda-landing-/main/LICENSE",
   "flags": {},
   "url": "https://github.com/kzlgum/inogda-landing-",
   "manifest": "https://raw.githubusercontent.com/kzlgum/inogda-landing-/main/module.json",
-  "download": "https://github.com/kzlgum/inogda-landing-/releases/download/v2.0.1/inogda-landing-v2.0.1.zip?v=2.0.1",
-  "bugs": "https://github.com/kzlgum/inogda-landing-/issues"
+  "download": "https://github.com/kzlgum/inogda-landing-/releases/download/v2.0.2/inogda-landing-v2.0.2.zip?v=2.0.2",
+  "bugs": "https://github.com/kzlgum/inogda-landing-/issues",
+  "media": [
+    {
+      "type": "setup",
+      "url": "https://raw.githubusercontent.com/kzlgum/inogda-landing-/main/assets/bg-landing.webp",
+      "thumbnail": "https://raw.githubusercontent.com/kzlgum/inogda-landing-/main/assets/bg-landing-thumb.webp"
+    }
+  ]
 }

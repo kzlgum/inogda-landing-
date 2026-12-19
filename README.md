@@ -52,7 +52,13 @@
 
 ### По manifest-ссылке
 
-После публикации релиза на GitHub укажите в Foundry URL файла `module.json` из репозитория (или установите вручную по zip).
+В Foundry VTT: **Setup → Add-on Modules → Install Module**, в поле «Manifest URL» вставьте:
+
+```text
+https://raw.githubusercontent.com/kzlgum/inogda-landing-/main/module.json
+```
+
+Не используйте ссылку вида `github.com/.../blob/...` — это HTML-страница, а не JSON-манифест.
 
 ## Быстрый старт
 

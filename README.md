@@ -15,7 +15,8 @@
 
 - **«Летопись»**: вид раздела с большими карточками.
 
-<img width="2846" height="1336" alt="изображение" src="https://github.com/user-attachments/assets/eeb272c5-6fe6-4bb0-acd8-9713b1eee9aa" />
+<img width="1240" height="492" alt="23420261219_114206_compressed" src="https://github.com/user-attachments/assets/708efa15-283c-4413-a0a8-0fa6c6eebaf9" />
+
 
   
   

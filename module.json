@@ -1,0 +1,25 @@
+{
+  "id": "inogda-landing",
+  "title": "Inogda Landing",
+  "description": "Настраиваемая титульная сцена-лендинг для Foundry VTT: карточки персонажей, разделы и подкатегории, «Летопись», диалоги с иллюстрациями и музыкой, настройка фона, эффектов и цветовых схем.",
+  "version": "2.0.0",
+  "compatibility": {
+    "minimum": "14",
+    "verified": "14"
+  },
+  "authors": [
+    {
+      "name": "Inogda Landing contributors"
+    }
+  ],
+  "esmodules": [
+    "scripts/landing.mjs"
+  ],
+  "styles": [
+    "styles/landing.css"
+  ],
+  "readme": "README.md",
+  "changelog": "CHANGELOG.md",
+  "license": "MIT",
+  "flags": {}
+}
